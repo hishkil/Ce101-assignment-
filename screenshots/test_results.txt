@@ -1,0 +1,19 @@
+CE101 Assignment Test Results
+
+Original program:
+Test 1: 5
+Test 2: 0
+
+Optimized time program:
+Test 1: 5
+Test 2: 0
+
+Optimized space program:
+Test 1: 5
+Test 2: 0
+
+Extra tests:
+Extra Test 1: 2
+Extra Test 2: 0
+
+All tests produced the expected outputs.
